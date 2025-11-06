@@ -1,0 +1,14 @@
+public class Throw
+{
+public static void display(int roll no)
+{
+if(roll no<204)
+throw new ArrayIndexOutOfBoundException("You Are in CA-1 Section");
+else
+throw new ArithmeticException("You are in other section");
+}
+public static void main(String args[])
+{
+display(54)
+}
+}
